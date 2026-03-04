@@ -16,7 +16,7 @@ services:
     ports:
       - "8082:80"
     environment:
-      - NAGIOSADMIN_USER=admin
+      - NAGIOSADMIN_USER=nagiosadmin
       - NAGIOSADMIN_PASS=password
     deploy:
       placement:
